@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" width="760" height="420" role="img" aria-labelledby="t d" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title id="t">The railroad-to-sandbox dial</title>
+<desc id="d">A semicircular dial with five settings from left to right: 1 Cutscenes, 2 Guided, 3 Shared, 4 Open, 5 Emergent. The left end is labelled Railroad, more pre-written; the right end is labelled Sandbox, more emergent. A needle points straight up at the middle setting, with the caption: set it anywhere.</desc>
+<rect width="760" height="420" rx="16" fill="#ffffff"/>
+<path d="M90.0,340.0 A290,290 0 0 1 143.6,172.0 L265.9,258.9 A140,140 0 0 0 240.0,340.0 Z" fill="#dbe9f6" stroke="#ffffff" stroke-width="2"/>
+<text x="175.2" y="268.6" text-anchor="middle" font-size="26" font-weight="700" fill="#16324f">1</text>
+<text x="175.2" y="290.6" text-anchor="middle" font-size="15" font-weight="600" fill="#16324f">Cutscenes</text>
+<path d="M147.2,167.1 A290,290 0 0 1 287.5,65.1 L335.3,207.3 A140,140 0 0 0 267.6,256.5 Z" fill="#b7d4ee" stroke="#ffffff" stroke-width="2"/>
+<text x="253.6" y="160.1" text-anchor="middle" font-size="26" font-weight="700" fill="#16324f">2</text>
+<text x="253.6" y="182.1" text-anchor="middle" font-size="15" font-weight="600" fill="#16324f">Guided</text>
+<path d="M293.3,63.3 A290,290 0 0 1 466.7,63.3 L421.9,206.4 A140,140 0 0 0 338.1,206.4 Z" fill="#80b4dc" stroke="#ffffff" stroke-width="2"/>
+<text x="380.0" y="119.0" text-anchor="middle" font-size="26" font-weight="700" fill="#0f2438">3</text>
+<text x="380.0" y="141.0" text-anchor="middle" font-size="15" font-weight="600" fill="#0f2438">Shared</text>
+<path d="M472.5,65.1 A290,290 0 0 1 612.8,167.1 L492.4,256.5 A140,140 0 0 0 424.7,207.3 Z" fill="#3f86c0" stroke="#ffffff" stroke-width="2"/>
+<text x="506.4" y="160.1" text-anchor="middle" font-size="26" font-weight="700" fill="#ffffff">4</text>
+<text x="506.4" y="182.1" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff">Open</text>
+<path d="M616.4,172.0 A290,290 0 0 1 670.0,340.0 L520.0,340.0 A140,140 0 0 0 494.1,258.9 Z" fill="#1f5c94" stroke="#ffffff" stroke-width="2"/>
+<text x="584.8" y="268.6" text-anchor="middle" font-size="26" font-weight="700" fill="#ffffff">5</text>
+<text x="584.8" y="290.6" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff">Emergent</text>
+<line x1="380" y1="340" x2="380.0" y2="218.0" stroke="#1b1f24" stroke-width="5" stroke-linecap="round"/>
+<circle cx="380" cy="340" r="16" fill="#1b1f24"/>
+<circle cx="380" cy="340" r="6" fill="#ffffff"/>
+<text x="380" y="386" text-anchor="middle" font-size="15" font-style="italic" fill="#3a4350">Set it anywhere</text>
+<text x="160" y="374" text-anchor="middle" font-size="17" font-weight="700" fill="#16324f">RAILROAD</text>
+<text x="160" y="396" text-anchor="middle" font-size="14" fill="#3a4350">more pre-written</text>
+<text x="600" y="374" text-anchor="middle" font-size="17" font-weight="700" fill="#1f5c94">SANDBOX</text>
+<text x="600" y="396" text-anchor="middle" font-size="14" fill="#3a4350">more emergent</text>
+</svg>
