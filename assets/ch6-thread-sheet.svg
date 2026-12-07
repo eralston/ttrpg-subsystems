@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 941" width="760" height="941" role="img" aria-labelledby="title desc" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title id="title">Plot thread sheet: The Arcology Doesn't Sleep</title>
+<desc id="desc">Plot-thread sheet. Momentum is rated 2. An eight-segment clock, Something Stirs, has three segments filled. A four-step track, What the Runners Know, has one filled. A next-beat menu lists six beats, one used and one struck. A four-step turn, inputs, outputs and player guesses follow.</desc>
+<rect x="0.0" y="0.0" width="760.0" height="941.0" rx="16" fill="#fcfcfb" stroke="#d9d8d3" stroke-width="1"/>
+<rect x="0.0" y="0.0" width="760.0" height="76.0" rx="16" fill="#104281" stroke="none" stroke-width="1"/>
+<rect x="0.0" y="40.0" width="760.0" height="36.0" rx="0" fill="#104281" stroke="none" stroke-width="1"/>
+<text x="24.0" y="28.0" font-size="11" font-weight="700" fill="#cde2fb" text-anchor="start" letter-spacing="1.5">PLOT THREAD</text>
+<text x="24.0" y="60.0" font-size="24" font-weight="700" fill="#ffffff" text-anchor="start">THE ARCOLOGY DOESN'T SLEEP</text>
+<text x="24.0" y="104.0" font-size="15" font-weight="400" fill="#52514e" text-anchor="start" font-style="italic">Something in the old Renraku Arcology's systems is waking up. Whoever understands it first</text>
+<text x="24.0" y="124.0" font-size="15" font-weight="400" fill="#52514e" text-anchor="start" font-style="italic">decides what it becomes.</text>
+<text x="24.0" y="146.0" font-size="12" font-weight="400" fill="#8a8984" text-anchor="start">Turn: each downtime · Used when: the runners work in or near the arcology · Not used: if the table isn't curious (let</text>
+<text x="24.0" y="162.0" font-size="12" font-weight="400" fill="#8a8984" text-anchor="start">it go dormant)</text>
+<text x="24.0" y="192.0" font-size="11" font-weight="700" fill="#1c5cab" text-anchor="start" letter-spacing="1.2">RATING</text>
+<line x1="24.0" y1="198.0" x2="370.0" y2="198.0" stroke="#d9d8d3" stroke-width="1" stroke-linecap="butt"/>
+<text x="24.0" y="229.0" font-size="13" font-weight="700" fill="#0b0b0b" text-anchor="start">MOMENTUM</text>
+<circle cx="269.0" cy="224.0" r="7" fill="#2a78d6" stroke="#52514e" stroke-width="1.3"/>
+<circle cx="287.0" cy="224.0" r="7" fill="#2a78d6" stroke="#52514e" stroke-width="1.3"/>
+<circle cx="305.0" cy="224.0" r="7" fill="#fcfcfb" stroke="#52514e" stroke-width="1.3"/>
+<circle cx="323.0" cy="224.0" r="7" fill="#fcfcfb" stroke="#52514e" stroke-width="1.3"/>
+<circle cx="341.0" cy="224.0" r="7" fill="#fcfcfb" stroke="#52514e" stroke-width="1.3"/>
+<circle cx="359.0" cy="224.0" r="7" fill="#fcfcfb" stroke="#52514e" stroke-width="1.3"/>
+<text x="24.0" y="248.0" font-size="12" font-weight="400" fill="#52514e" text-anchor="start">How hard the thread pushes. Each downtime, roll 2 ×</text>
+<text x="24.0" y="264.0" font-size="12" font-weight="400" fill="#52514e" text-anchor="start">Momentum dice; each 5–6 ticks the clock.</text>
+<text x="24.0" y="294.0" font-size="11" font-weight="700" fill="#1c5cab" text-anchor="start" letter-spacing="1.2">TRACK</text>
+<line x1="24.0" y1="300.0" x2="370.0" y2="300.0" stroke="#d9d8d3" stroke-width="1" stroke-linecap="butt"/>
+<text x="24.0" y="331.0" font-size="13" font-weight="700" fill="#0b0b0b" text-anchor="start">WHAT THE RUNNERS KNOW</text>
+<rect x="24.0" y="340.0" width="21.0" height="21.0" rx="3" fill="#2a78d6" stroke="#52514e" stroke-width="1.3"/>
+<text x="34.5" y="375.0" font-size="10" font-weight="400" fill="#8a8984" text-anchor="middle">1</text>
+<rect x="51.0" y="340.0" width="21.0" height="21.0" rx="3" fill="#fcfcfb" stroke="#52514e" stroke-width="1.3"/>
+<text x="61.5" y="375.0" font-size="10" font-weight="400" fill="#8a8984" text-anchor="middle">2</text>
+<rect x="78.0" y="340.0" width="21.0" height="21.0" rx="3" fill="#fcfcfb" stroke="#52514e" stroke-width="1.3"/>
+<text x="88.5" y="375.0" font-size="10" font-weight="400" fill="#8a8984" text-anchor="middle">3</text>
+<rect x="105.0" y="340.0" width="21.0" height="21.0" rx="3" fill="#fcfcfb" stroke="#52514e" stroke-width="1.3"/>
+<text x="115.5" y="375.0" font-size="10" font-weight="400" fill="#8a8984" text-anchor="middle">4</text>
+<text x="24.0" y="394.0" font-size="12" font-weight="400" fill="#52514e" text-anchor="start">1 something is wrong · 2 it lives in the building's</text>
+<text x="24.0" y="410.0" font-size="12" font-weight="400" fill="#52514e" text-anchor="start">systems · 3 it's tied to the 2059 shutdown · 4 they know</text>
+<text x="24.0" y="426.0" font-size="12" font-weight="400" fill="#52514e" text-anchor="start">what it wants</text>
+<text x="24.0" y="462.0" font-size="11" font-weight="700" fill="#1c5cab" text-anchor="start" letter-spacing="1.2">NEXT-BEAT MENU</text>
+<line x1="24.0" y1="468.0" x2="370.0" y2="468.0" stroke="#d9d8d3" stroke-width="1" stroke-linecap="butt"/>
+<rect x="24.0" y="489.0" width="12.0" height="12.0" rx="2" fill="#2a78d6" stroke="#52514e" stroke-width="1.2"/>
+<path d="M26.5,495.0 l3,3 l5,-6" fill="none" stroke="#ffffff" stroke-width="1.8"/>
+<text x="44.0" y="499.0" font-size="13" font-weight="400" fill="#0b0b0b" text-anchor="start">Stairwell lights spell out a runner's name</text>
+<rect x="24.0" y="512.0" width="12.0" height="12.0" rx="2" fill="#fcfcfb" stroke="#52514e" stroke-width="1.2"/>
+<text x="44.0" y="522.0" font-size="13" font-weight="400" fill="#0b0b0b" text-anchor="start">A Renraku extraction team is seen on the lower</text>
+<text x="44.0" y="539.0" font-size="13" font-weight="400" fill="#0b0b0b" text-anchor="start">levels</text>
+<rect x="24.0" y="552.0" width="12.0" height="12.0" rx="2" fill="#fcfcfb" stroke="#52514e" stroke-width="1.2"/>
+<text x="44.0" y="562.0" font-size="13" font-weight="400" fill="#0b0b0b" text-anchor="start">A technomancer contact starts dreaming in code</text>
+<rect x="24.0" y="575.0" width="12.0" height="12.0" rx="2" fill="#fcfcfb" stroke="#52514e" stroke-width="1.2"/>
+<text x="44.0" y="585.0" font-size="13" font-weight="400" fill="#0b0b0b" text-anchor="start">An old Renraku access code works again</text>
+<rect x="24.0" y="598.0" width="12.0" height="12.0" rx="2" fill="#fcfcfb" stroke="#52514e" stroke-width="1.2"/>
+<text x="44.0" y="608.0" font-size="13" font-weight="400" fill="#52514e" text-anchor="start">A Knight Errant patrol vanishes on the upper</text>
+<line x1="44.0" y1="603.5" x2="312.8" y2="603.5" stroke="#52514e" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="44.0" y="625.0" font-size="13" font-weight="400" fill="#52514e" text-anchor="start">floors</text>
+<line x1="44.0" y1="620.5" x2="80.7" y2="620.5" stroke="#52514e" stroke-width="1.2" stroke-linecap="butt"/>
+<rect x="24.0" y="638.0" width="12.0" height="12.0" rx="2" fill="#fcfcfb" stroke="#52514e" stroke-width="1.2"/>
+<text x="44.0" y="648.0" font-size="13" font-weight="400" fill="#0b0b0b" text-anchor="start">The building's public grid offers the runners a</text>
+<text x="44.0" y="665.0" font-size="13" font-weight="400" fill="#0b0b0b" text-anchor="start">job</text>
+<rect x="24.0" y="678.0" width="12.0" height="12.0" rx="2" fill="#fcfcfb" stroke="#52514e" stroke-width="1.2"/>
+<line x1="44.0" y1="690.0" x2="370.0" y2="690.0" stroke="#d9d8d3" stroke-width="1" stroke-linecap="butt" stroke-dasharray="3 3"/>
+<text x="390.0" y="192.0" font-size="11" font-weight="700" fill="#1c5cab" text-anchor="start" letter-spacing="1.2">CLOCK</text>
+<line x1="390.0" y1="198.0" x2="736.0" y2="198.0" stroke="#d9d8d3" stroke-width="1" stroke-linecap="butt"/>
+<path d="M424.0,252.0 L424.0,220.0 A32,32 0 0 1 446.6,229.4 Z" fill="#2a78d6" stroke="#52514e" stroke-width="1.5"/>
+<path d="M424.0,252.0 L446.6,229.4 A32,32 0 0 1 456.0,252.0 Z" fill="#2a78d6" stroke="#52514e" stroke-width="1.5"/>
+<path d="M424.0,252.0 L456.0,252.0 A32,32 0 0 1 446.6,274.6 Z" fill="#2a78d6" stroke="#52514e" stroke-width="1.5"/>
+<path d="M424.0,252.0 L446.6,274.6 A32,32 0 0 1 424.0,284.0 Z" fill="#fcfcfb" stroke="#52514e" stroke-width="1.5"/>
+<path d="M424.0,252.0 L424.0,284.0 A32,32 0 0 1 401.4,274.6 Z" fill="#fcfcfb" stroke="#52514e" stroke-width="1.5"/>
+<path d="M424.0,252.0 L401.4,274.6 A32,32 0 0 1 392.0,252.0 Z" fill="#fcfcfb" stroke="#52514e" stroke-width="1.5"/>
+<path d="M424.0,252.0 L392.0,252.0 A32,32 0 0 1 401.4,229.4 Z" fill="#fcfcfb" stroke="#52514e" stroke-width="1.5"/>
+<path d="M424.0,252.0 L401.4,229.4 A32,32 0 0 1 424.0,220.0 Z" fill="#fcfcfb" stroke="#52514e" stroke-width="1.5"/>
+<text x="472.0" y="230.0" font-size="13" font-weight="700" fill="#0b0b0b" text-anchor="start">SOMETHING STIRS</text>
+<text x="472.0" y="249.0" font-size="12" font-weight="400" fill="#52514e" text-anchor="start">At 2, 4 and 6: play a beat from the menu. At</text>
+<text x="472.0" y="265.0" font-size="12" font-weight="400" fill="#52514e" text-anchor="start">8: the building makes its move, built from</text>
+<text x="472.0" y="281.0" font-size="12" font-weight="400" fill="#52514e" text-anchor="start">whatever is on this sheet.</text>
+<text x="390.0" y="316.0" font-size="11" font-weight="700" fill="#1c5cab" text-anchor="start" letter-spacing="1.2">TURN (EACH DOWNTIME)</text>
+<line x1="390.0" y1="322.0" x2="736.0" y2="322.0" stroke="#d9d8d3" stroke-width="1" stroke-linecap="butt"/>
+<circle cx="399.0" cy="349.0" r="9" fill="#cde2fb" stroke="none" stroke-width="1"/>
+<text x="399.0" y="353.0" font-size="11" font-weight="700" fill="#104281" text-anchor="middle">1</text>
+<text x="416.0" y="353.0" font-size="13" font-weight="400" fill="#0b0b0b" text-anchor="start">Roll 2 × Momentum dice. Tick once per 5–6.</text>
+<circle cx="399.0" cy="373.0" r="9" fill="#cde2fb" stroke="none" stroke-width="1"/>
+<text x="399.0" y="377.0" font-size="11" font-weight="700" fill="#104281" text-anchor="middle">2</text>
+<text x="416.0" y="377.0" font-size="13" font-weight="400" fill="#0b0b0b" text-anchor="start">Crossed 2, 4 or 6? Play a menu beat as news or a</text>
+<text x="416.0" y="395.0" font-size="13" font-weight="400" fill="#0b0b0b" text-anchor="start">scene.</text>
+<circle cx="399.0" cy="415.0" r="9" fill="#cde2fb" stroke="none" stroke-width="1"/>
+<text x="399.0" y="419.0" font-size="11" font-weight="700" fill="#104281" text-anchor="middle">3</text>
+<text x="416.0" y="419.0" font-size="13" font-weight="400" fill="#0b0b0b" text-anchor="start">Runners worked inside? Momentum +1 (max 3). Laid</text>
+<text x="416.0" y="437.0" font-size="13" font-weight="400" fill="#0b0b0b" text-anchor="start">low? –1 (min 1).</text>
+<circle cx="399.0" cy="457.0" r="9" fill="#cde2fb" stroke="none" stroke-width="1"/>
+<text x="399.0" y="461.0" font-size="11" font-weight="700" fill="#104281" text-anchor="middle">4</text>
+<text x="416.0" y="461.0" font-size="13" font-weight="400" fill="#0b0b0b" text-anchor="start">Curate the menu: strike what's impossible, add</text>
+<text x="416.0" y="479.0" font-size="13" font-weight="400" fill="#0b0b0b" text-anchor="start">one idea.</text>
+<text x="24.0" y="712.0" font-size="11" font-weight="700" fill="#1c5cab" text-anchor="start" letter-spacing="1.2">CHARACTERS PUT IN</text>
+<line x1="24.0" y1="718.0" x2="370.0" y2="718.0" stroke="#d9d8d3" stroke-width="1" stroke-linecap="butt"/>
+<circle cx="28.0" cy="745.0" r="2.5" fill="#52514e" stroke="none" stroke-width="1"/>
+<text x="36.0" y="749.0" font-size="13" font-weight="400" fill="#0b0b0b" text-anchor="start">Legwork: each success raises KNOW by 1</text>
+<circle cx="28.0" cy="768.0" r="2.5" fill="#52514e" stroke="none" stroke-width="1"/>
+<text x="36.0" y="772.0" font-size="13" font-weight="400" fill="#0b0b0b" text-anchor="start">At KNOW 2+, a run against the source erases 2 ticks</text>
+<circle cx="28.0" cy="791.0" r="2.5" fill="#52514e" stroke="none" stroke-width="1"/>
+<text x="36.0" y="795.0" font-size="13" font-weight="400" fill="#0b0b0b" text-anchor="start">Working inside raises Momentum</text>
+<text x="390.0" y="712.0" font-size="11" font-weight="700" fill="#1c5cab" text-anchor="start" letter-spacing="1.2">CHARACTERS GET OUT</text>
+<line x1="390.0" y1="718.0" x2="736.0" y2="718.0" stroke="#d9d8d3" stroke-width="1" stroke-linecap="butt"/>
+<circle cx="394.0" cy="745.0" r="2.5" fill="#52514e" stroke="none" stroke-width="1"/>
+<text x="402.0" y="749.0" font-size="13" font-weight="400" fill="#0b0b0b" text-anchor="start">Each KNOW level is intel that Renraku, Knight</text>
+<text x="402.0" y="766.0" font-size="13" font-weight="400" fill="#0b0b0b" text-anchor="start">Errant or the residents will pay for</text>
+<circle cx="394.0" cy="785.0" r="2.5" fill="#52514e" stroke="none" stroke-width="1"/>
+<text x="402.0" y="789.0" font-size="13" font-weight="400" fill="#0b0b0b" text-anchor="start">At KNOW 4: bargain with it, or end it</text>
+<text x="24.0" y="819.0" font-size="11" font-weight="700" fill="#1c5cab" text-anchor="start" letter-spacing="1.2">PLAYER GUESSES</text>
+<line x1="24.0" y1="825.0" x2="736.0" y2="825.0" stroke="#d9d8d3" stroke-width="1" stroke-linecap="butt"/>
+<rect x="24.0" y="844.0" width="3.0" height="19.0" rx="1" fill="#eb6834" stroke="none" stroke-width="1"/>
+<text x="36.0" y="856.0" font-size="13" font-weight="400" fill="#52514e" text-anchor="start" font-style="italic">"It's Deus. It never really left." (Ash)</text>
+<rect x="24.0" y="869.0" width="3.0" height="19.0" rx="1" fill="#eb6834" stroke="none" stroke-width="1"/>
+<text x="36.0" y="881.0" font-size="13" font-weight="400" fill="#52514e" text-anchor="start" font-style="italic">"Someone is faking it to scare the residents out." (Dee)</text>
+<line x1="24.0" y1="909.0" x2="736.0" y2="909.0" stroke="#d9d8d3" stroke-width="1" stroke-linecap="butt"/>
+</svg>

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 470" width="760" height="470" role="img" aria-labelledby="title desc" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title id="title">Player and GM versions of the same sheet</title>
+<desc id="desc">Two sheets side by side. Both share the same clock at the top. The player version adds the ratings the runners know, what we think is going on, guesses and plans, and rule reminders. The GM version, drawn with dashed secret zones, adds all ratings including hidden ones, what really happens when the clock fills, the full next-beat menu, an event table, and the rival's short form.</desc>
+<rect x="0.0" y="0.0" width="760.0" height="470.0" rx="16" fill="#fcfcfb" stroke="#d9d8d3" stroke-width="1"/>
+<text x="24.0" y="34.0" font-size="16" font-weight="700" fill="#0b0b0b" text-anchor="start">Player version</text>
+<text x="360.0" y="34.0" font-size="12" font-weight="400" fill="#8a8984" text-anchor="end" font-style="italic">On the table</text>
+<rect x="24.0" y="48.0" width="336.0" height="400.0" rx="8" fill="#ffffff" stroke="#52514e" stroke-width="1.2"/>
+<rect x="36.0" y="60.0" width="312.0" height="70.0" rx="6" fill="#2a78d6" stroke="none" stroke-width="1"/>
+<path d="M64.0,95.0 L64.0,75.0 A20,20 0 0 1 78.1,80.9 Z" fill="#cde2fb" stroke="#52514e" stroke-width="1.5"/>
+<path d="M64.0,95.0 L78.1,80.9 A20,20 0 0 1 84.0,95.0 Z" fill="#cde2fb" stroke="#52514e" stroke-width="1.5"/>
+<path d="M64.0,95.0 L84.0,95.0 A20,20 0 0 1 78.1,109.1 Z" fill="#cde2fb" stroke="#52514e" stroke-width="1.5"/>
+<path d="M64.0,95.0 L78.1,109.1 A20,20 0 0 1 64.0,115.0 Z" fill="#fcfcfb" stroke="#52514e" stroke-width="1.5"/>
+<path d="M64.0,95.0 L64.0,115.0 A20,20 0 0 1 49.9,109.1 Z" fill="#fcfcfb" stroke="#52514e" stroke-width="1.5"/>
+<path d="M64.0,95.0 L49.9,109.1 A20,20 0 0 1 44.0,95.0 Z" fill="#fcfcfb" stroke="#52514e" stroke-width="1.5"/>
+<path d="M64.0,95.0 L44.0,95.0 A20,20 0 0 1 49.9,80.9 Z" fill="#fcfcfb" stroke="#52514e" stroke-width="1.5"/>
+<path d="M64.0,95.0 L49.9,80.9 A20,20 0 0 1 64.0,75.0 Z" fill="#fcfcfb" stroke="#52514e" stroke-width="1.5"/>
+<text x="96.0" y="100.0" font-size="13" font-weight="700" fill="#ffffff" text-anchor="start">Clock: Something Stirs</text>
+<rect x="36.0" y="138.0" width="312.0" height="52.0" rx="6" fill="#cde2fb" stroke="none" stroke-width="1"/>
+<text x="48.0" y="160.0" font-size="13" font-weight="600" fill="#0b0b0b" text-anchor="start">Ratings the runners know</text>
+<rect x="36.0" y="198.0" width="312.0" height="70.0" rx="6" fill="#cde2fb" stroke="none" stroke-width="1"/>
+<text x="48.0" y="220.0" font-size="13" font-weight="600" fill="#0b0b0b" text-anchor="start">What we think is going on</text>
+<rect x="36.0" y="276.0" width="312.0" height="90.0" rx="6" fill="#cde2fb" stroke="none" stroke-width="1"/>
+<text x="48.0" y="298.0" font-size="13" font-weight="600" fill="#0b0b0b" text-anchor="start">Guesses and plans</text>
+<rect x="36.0" y="374.0" width="312.0" height="44.0" rx="6" fill="#cde2fb" stroke="none" stroke-width="1"/>
+<text x="48.0" y="396.0" font-size="13" font-weight="600" fill="#0b0b0b" text-anchor="start">Rule reminders</text>
+<text x="400.0" y="34.0" font-size="16" font-weight="700" fill="#0b0b0b" text-anchor="start">GM version</text>
+<text x="736.0" y="34.0" font-size="12" font-weight="400" fill="#8a8984" text-anchor="end" font-style="italic">Behind the screen</text>
+<rect x="400.0" y="48.0" width="336.0" height="400.0" rx="8" fill="#ffffff" stroke="#52514e" stroke-width="1.2"/>
+<rect x="412.0" y="60.0" width="312.0" height="70.0" rx="6" fill="#2a78d6" stroke="none" stroke-width="1"/>
+<path d="M440.0,95.0 L440.0,75.0 A20,20 0 0 1 454.1,80.9 Z" fill="#cde2fb" stroke="#52514e" stroke-width="1.5"/>
+<path d="M440.0,95.0 L454.1,80.9 A20,20 0 0 1 460.0,95.0 Z" fill="#cde2fb" stroke="#52514e" stroke-width="1.5"/>
+<path d="M440.0,95.0 L460.0,95.0 A20,20 0 0 1 454.1,109.1 Z" fill="#cde2fb" stroke="#52514e" stroke-width="1.5"/>
+<path d="M440.0,95.0 L454.1,109.1 A20,20 0 0 1 440.0,115.0 Z" fill="#fcfcfb" stroke="#52514e" stroke-width="1.5"/>
+<path d="M440.0,95.0 L440.0,115.0 A20,20 0 0 1 425.9,109.1 Z" fill="#fcfcfb" stroke="#52514e" stroke-width="1.5"/>
+<path d="M440.0,95.0 L425.9,109.1 A20,20 0 0 1 420.0,95.0 Z" fill="#fcfcfb" stroke="#52514e" stroke-width="1.5"/>
+<path d="M440.0,95.0 L420.0,95.0 A20,20 0 0 1 425.9,80.9 Z" fill="#fcfcfb" stroke="#52514e" stroke-width="1.5"/>
+<path d="M440.0,95.0 L425.9,80.9 A20,20 0 0 1 440.0,75.0 Z" fill="#fcfcfb" stroke="#52514e" stroke-width="1.5"/>
+<text x="472.0" y="100.0" font-size="13" font-weight="700" fill="#ffffff" text-anchor="start">Clock: Something Stirs</text>
+<rect x="412.0" y="138.0" width="312.0" height="52.0" rx="6" fill="#f3f2ee" stroke="#52514e" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="424.0" y="160.0" font-size="13" font-weight="600" fill="#0b0b0b" text-anchor="start">All ratings, including hidden ones</text>
+<rect x="412.0" y="198.0" width="312.0" height="52.0" rx="6" fill="#f3f2ee" stroke="#52514e" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="424.0" y="220.0" font-size="13" font-weight="600" fill="#0b0b0b" text-anchor="start">When full: what really happens</text>
+<rect x="412.0" y="258.0" width="312.0" height="70.0" rx="6" fill="#f3f2ee" stroke="#52514e" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="424.0" y="280.0" font-size="13" font-weight="600" fill="#0b0b0b" text-anchor="start">Full next-beat menu</text>
+<rect x="412.0" y="336.0" width="312.0" height="44.0" rx="6" fill="#f3f2ee" stroke="#52514e" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="424.0" y="358.0" font-size="13" font-weight="600" fill="#0b0b0b" text-anchor="start">Event table</text>
+<rect x="412.0" y="388.0" width="312.0" height="34.0" rx="6" fill="#f3f2ee" stroke="#52514e" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="424.0" y="410.0" font-size="13" font-weight="600" fill="#0b0b0b" text-anchor="start">Rival's short form</text>
+<path d="M360,95 L398,95" stroke="#1c5cab" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="379.0" y="85.0" font-size="10.5" font-weight="700" fill="#1c5cab" text-anchor="middle">same</text>
+</svg>

@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 548" width="760" height="548" role="img" aria-labelledby="title desc" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title id="title">Anatomy of a sheet for a thing</title>
+<desc id="desc">A sheet divided into six zones from top to bottom: 1 identity, 2 numbers (largest), 3 reminders, 4 workshop, 5 notes and guesses, 6 history. A legend beside it explains each zone.</desc>
+<rect x="0.0" y="0.0" width="760.0" height="548.0" rx="16" fill="#fcfcfb" stroke="#d9d8d3" stroke-width="1"/>
+<rect x="18.0" y="18.0" width="342.0" height="502.0" rx="8" fill="#ffffff" stroke="#52514e" stroke-width="1.2"/>
+<rect x="24.0" y="24.0" width="330.0" height="54.0" rx="6" fill="#104281" stroke="none" stroke-width="1"/>
+<circle cx="46.0" cy="51.0" r="13" fill="#ffffff" stroke="none" stroke-width="1"/>
+<text x="46.0" y="56.0" font-size="13" font-weight="700" fill="#104281" text-anchor="middle">1</text>
+<text x="70.0" y="56.0" font-size="14" font-weight="700" fill="#ffffff" text-anchor="start">Identity</text>
+<rect x="24.0" y="88.0" width="330.0" height="120.0" rx="6" fill="#2a78d6" stroke="none" stroke-width="1"/>
+<circle cx="46.0" cy="148.0" r="13" fill="#ffffff" stroke="none" stroke-width="1"/>
+<text x="46.0" y="153.0" font-size="13" font-weight="700" fill="#104281" text-anchor="middle">2</text>
+<text x="70.0" y="153.0" font-size="14" font-weight="700" fill="#ffffff" text-anchor="start">Numbers</text>
+<rect x="24.0" y="218.0" width="330.0" height="64.0" rx="6" fill="#5598e7" stroke="none" stroke-width="1"/>
+<circle cx="46.0" cy="250.0" r="13" fill="#ffffff" stroke="none" stroke-width="1"/>
+<text x="46.0" y="255.0" font-size="13" font-weight="700" fill="#104281" text-anchor="middle">3</text>
+<text x="70.0" y="255.0" font-size="14" font-weight="700" fill="#0b0b0b" text-anchor="start">Reminders</text>
+<rect x="24.0" y="292.0" width="330.0" height="84.0" rx="6" fill="#86b6ef" stroke="none" stroke-width="1"/>
+<circle cx="46.0" cy="334.0" r="13" fill="#ffffff" stroke="none" stroke-width="1"/>
+<text x="46.0" y="339.0" font-size="13" font-weight="700" fill="#104281" text-anchor="middle">4</text>
+<text x="70.0" y="339.0" font-size="14" font-weight="700" fill="#0b0b0b" text-anchor="start">Workshop</text>
+<rect x="24.0" y="386.0" width="330.0" height="74.0" rx="6" fill="#b7d3f6" stroke="none" stroke-width="1"/>
+<circle cx="46.0" cy="423.0" r="13" fill="#ffffff" stroke="none" stroke-width="1"/>
+<text x="46.0" y="428.0" font-size="13" font-weight="700" fill="#104281" text-anchor="middle">5</text>
+<text x="70.0" y="428.0" font-size="14" font-weight="700" fill="#0b0b0b" text-anchor="start">Notes and guesses</text>
+<rect x="24.0" y="470.0" width="330.0" height="44.0" rx="6" fill="#cde2fb" stroke="none" stroke-width="1"/>
+<circle cx="46.0" cy="492.0" r="13" fill="#ffffff" stroke="none" stroke-width="1"/>
+<text x="46.0" y="497.0" font-size="13" font-weight="700" fill="#104281" text-anchor="middle">6</text>
+<text x="70.0" y="497.0" font-size="14" font-weight="700" fill="#0b0b0b" text-anchor="start">History</text>
+<circle cx="403.0" cy="44.0" r="13" fill="#cde2fb" stroke="none" stroke-width="1"/>
+<text x="403.0" y="49.0" font-size="13" font-weight="700" fill="#104281" text-anchor="middle">1</text>
+<text x="426.0" y="49.0" font-size="14" font-weight="700" fill="#0b0b0b" text-anchor="start">Identity</text>
+<text x="426.0" y="69.0" font-size="12.5" font-weight="400" fill="#52514e" text-anchor="start">Name, type and a one-line purpose. Says what this</text>
+<text x="426.0" y="86.0" font-size="12.5" font-weight="400" fill="#52514e" text-anchor="start">sheet is for at a glance.</text>
+<circle cx="403.0" cy="120.0" r="13" fill="#cde2fb" stroke="none" stroke-width="1"/>
+<text x="403.0" y="125.0" font-size="13" font-weight="700" fill="#104281" text-anchor="middle">2</text>
+<text x="426.0" y="125.0" font-size="14" font-weight="700" fill="#0b0b0b" text-anchor="start">Numbers</text>
+<text x="426.0" y="145.0" font-size="12.5" font-weight="400" fill="#52514e" text-anchor="start">Ratings, tracks and clocks. Biggest on the page:</text>
+<text x="426.0" y="162.0" font-size="12.5" font-weight="400" fill="#52514e" text-anchor="start">they change most often.</text>
+<circle cx="403.0" cy="196.0" r="13" fill="#cde2fb" stroke="none" stroke-width="1"/>
+<text x="403.0" y="201.0" font-size="13" font-weight="700" fill="#104281" text-anchor="middle">3</text>
+<text x="426.0" y="201.0" font-size="14" font-weight="700" fill="#0b0b0b" text-anchor="start">Reminders</text>
+<text x="426.0" y="221.0" font-size="12.5" font-weight="400" fill="#52514e" text-anchor="start">The turn in a few steps, and what happens when</text>
+<text x="426.0" y="238.0" font-size="12.5" font-weight="400" fill="#52514e" text-anchor="start">each track fills.</text>
+<circle cx="403.0" cy="272.0" r="13" fill="#cde2fb" stroke="none" stroke-width="1"/>
+<text x="403.0" y="277.0" font-size="13" font-weight="700" fill="#104281" text-anchor="middle">4</text>
+<text x="426.0" y="277.0" font-size="14" font-weight="700" fill="#0b0b0b" text-anchor="start">Workshop</text>
+<text x="426.0" y="297.0" font-size="12.5" font-weight="400" fill="#52514e" text-anchor="start">The next-beat menu and open questions. What might</text>
+<text x="426.0" y="314.0" font-size="12.5" font-weight="400" fill="#52514e" text-anchor="start">happen next.</text>
+<circle cx="403.0" cy="348.0" r="13" fill="#cde2fb" stroke="none" stroke-width="1"/>
+<text x="403.0" y="353.0" font-size="13" font-weight="700" fill="#104281" text-anchor="middle">5</text>
+<text x="426.0" y="353.0" font-size="14" font-weight="700" fill="#0b0b0b" text-anchor="start">Notes and guesses</text>
+<text x="426.0" y="373.0" font-size="12.5" font-weight="400" fill="#52514e" text-anchor="start">Lined space for players' theories, plans and</text>
+<text x="426.0" y="390.0" font-size="12.5" font-weight="400" fill="#52514e" text-anchor="start">questions to the GM.</text>
+<circle cx="403.0" cy="424.0" r="13" fill="#cde2fb" stroke="none" stroke-width="1"/>
+<text x="403.0" y="429.0" font-size="13" font-weight="700" fill="#104281" text-anchor="middle">6</text>
+<text x="426.0" y="429.0" font-size="14" font-weight="700" fill="#0b0b0b" text-anchor="start">History</text>
+<text x="426.0" y="449.0" font-size="12.5" font-weight="400" fill="#52514e" text-anchor="start">A short ledger: what happened, when. Keeps the</text>
+<text x="426.0" y="466.0" font-size="12.5" font-weight="400" fill="#52514e" text-anchor="start">past from vanishing.</text>
+</svg>

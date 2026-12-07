@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 936" width="760" height="936" role="img" aria-labelledby="title desc" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title id="title">Place sheet: The Slag Pit</title>
+<desc id="desc">Place sheet for a dive bar. Ratings: Cover 3, Talk 3, Muscle 1. A six-box Attention track has two filled. The owner relationship ladder sits at +1. Lists of features, a visit procedure, a d6 event table, a next-beat menu and player notes follow.</desc>
+<rect x="0.0" y="0.0" width="760.0" height="936.0" rx="16" fill="#fcfcfb" stroke="#d9d8d3" stroke-width="1"/>
+<rect x="0.0" y="0.0" width="760.0" height="76.0" rx="16" fill="#104281" stroke="none" stroke-width="1"/>
+<rect x="0.0" y="40.0" width="760.0" height="36.0" rx="0" fill="#104281" stroke="none" stroke-width="1"/>
+<text x="24.0" y="28.0" font-size="11" font-weight="700" fill="#cde2fb" text-anchor="start" letter-spacing="1.5">PLACE · A DIVE BAR IN THE REDMOND BARRENS</text>
+<text x="24.0" y="60.0" font-size="24" font-weight="700" fill="#ffffff" text-anchor="start">THE SLAG PIT</text>
+<text x="24.0" y="104.0" font-size="15" font-weight="400" fill="#52514e" text-anchor="start" font-style="italic">The team's meeting spot: safe, useful, and a little more dangerous every time you do business</text>
+<text x="24.0" y="124.0" font-size="15" font-weight="400" fill="#52514e" text-anchor="start" font-style="italic">there.</text>
+<text x="24.0" y="146.0" font-size="12" font-weight="400" fill="#8a8984" text-anchor="start">Turn: each visit after a run · Used when: the team meets, hides or hears news here · Not used: for a one-off drink</text>
+<text x="24.0" y="176.0" font-size="11" font-weight="700" fill="#1c5cab" text-anchor="start" letter-spacing="1.2">RATINGS</text>
+<line x1="24.0" y1="182.0" x2="370.0" y2="182.0" stroke="#d9d8d3" stroke-width="1" stroke-linecap="butt"/>
+<text x="24.0" y="213.0" font-size="13" font-weight="700" fill="#0b0b0b" text-anchor="start">COVER</text>
+<circle cx="269.0" cy="208.0" r="7" fill="#2a78d6" stroke="#52514e" stroke-width="1.3"/>
+<circle cx="287.0" cy="208.0" r="7" fill="#2a78d6" stroke="#52514e" stroke-width="1.3"/>
+<circle cx="305.0" cy="208.0" r="7" fill="#2a78d6" stroke="#52514e" stroke-width="1.3"/>
+<circle cx="323.0" cy="208.0" r="7" fill="#fcfcfb" stroke="#52514e" stroke-width="1.3"/>
+<circle cx="341.0" cy="208.0" r="7" fill="#fcfcfb" stroke="#52514e" stroke-width="1.3"/>
+<circle cx="359.0" cy="208.0" r="7" fill="#fcfcfb" stroke="#52514e" stroke-width="1.3"/>
+<text x="24.0" y="232.0" font-size="12" font-weight="400" fill="#52514e" text-anchor="start">Resists surveillance and searches. Roll it to meet a</text>
+<text x="24.0" y="248.0" font-size="12" font-weight="400" fill="#52514e" text-anchor="start">Johnson unseen.</text>
+<text x="24.0" y="277.0" font-size="13" font-weight="700" fill="#0b0b0b" text-anchor="start">TALK</text>
+<circle cx="269.0" cy="272.0" r="7" fill="#2a78d6" stroke="#52514e" stroke-width="1.3"/>
+<circle cx="287.0" cy="272.0" r="7" fill="#2a78d6" stroke="#52514e" stroke-width="1.3"/>
+<circle cx="305.0" cy="272.0" r="7" fill="#2a78d6" stroke="#52514e" stroke-width="1.3"/>
+<circle cx="323.0" cy="272.0" r="7" fill="#fcfcfb" stroke="#52514e" stroke-width="1.3"/>
+<circle cx="341.0" cy="272.0" r="7" fill="#fcfcfb" stroke="#52514e" stroke-width="1.3"/>
+<circle cx="359.0" cy="272.0" r="7" fill="#fcfcfb" stroke="#52514e" stroke-width="1.3"/>
+<text x="24.0" y="296.0" font-size="12" font-weight="400" fill="#52514e" text-anchor="start">Rumors and faces on hand. Roll it; each 5–6 is one rumor.</text>
+<text x="24.0" y="325.0" font-size="13" font-weight="700" fill="#0b0b0b" text-anchor="start">MUSCLE</text>
+<circle cx="269.0" cy="320.0" r="7" fill="#2a78d6" stroke="#52514e" stroke-width="1.3"/>
+<circle cx="287.0" cy="320.0" r="7" fill="#fcfcfb" stroke="#52514e" stroke-width="1.3"/>
+<circle cx="305.0" cy="320.0" r="7" fill="#fcfcfb" stroke="#52514e" stroke-width="1.3"/>
+<circle cx="323.0" cy="320.0" r="7" fill="#fcfcfb" stroke="#52514e" stroke-width="1.3"/>
+<circle cx="341.0" cy="320.0" r="7" fill="#fcfcfb" stroke="#52514e" stroke-width="1.3"/>
+<circle cx="359.0" cy="320.0" r="7" fill="#fcfcfb" stroke="#52514e" stroke-width="1.3"/>
+<text x="24.0" y="344.0" font-size="12" font-weight="400" fill="#52514e" text-anchor="start">The bouncers: enough for drunks, not for a gang.</text>
+<text x="24.0" y="374.0" font-size="11" font-weight="700" fill="#1c5cab" text-anchor="start" letter-spacing="1.2">THE OWNER</text>
+<line x1="24.0" y1="380.0" x2="370.0" y2="380.0" stroke="#d9d8d3" stroke-width="1" stroke-linecap="butt"/>
+<text x="24.0" y="411.0" font-size="13" font-weight="700" fill="#0b0b0b" text-anchor="start">MAGS, THE OWNER</text>
+<rect x="81.3" y="420.0" width="27.0" height="24.0" rx="3" fill="#fcfcfb" stroke="#52514e" stroke-width="1.3"/>
+<text x="94.8" y="437.0" font-size="11" font-weight="400" fill="#52514e" text-anchor="middle">-3</text>
+<rect x="111.3" y="420.0" width="27.0" height="24.0" rx="3" fill="#fcfcfb" stroke="#52514e" stroke-width="1.3"/>
+<text x="124.8" y="437.0" font-size="11" font-weight="400" fill="#52514e" text-anchor="middle">-2</text>
+<rect x="141.3" y="420.0" width="27.0" height="24.0" rx="3" fill="#fcfcfb" stroke="#52514e" stroke-width="1.3"/>
+<text x="154.8" y="437.0" font-size="11" font-weight="400" fill="#52514e" text-anchor="middle">-1</text>
+<rect x="171.3" y="420.0" width="27.0" height="24.0" rx="3" fill="#fcfcfb" stroke="#52514e" stroke-width="1.3"/>
+<text x="184.8" y="437.0" font-size="11" font-weight="400" fill="#52514e" text-anchor="middle">0</text>
+<rect x="201.3" y="420.0" width="27.0" height="24.0" rx="3" fill="#2a78d6" stroke="#52514e" stroke-width="1.3"/>
+<text x="214.8" y="437.0" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">+1</text>
+<rect x="231.3" y="420.0" width="27.0" height="24.0" rx="3" fill="#fcfcfb" stroke="#52514e" stroke-width="1.3"/>
+<text x="244.8" y="437.0" font-size="11" font-weight="400" fill="#52514e" text-anchor="middle">+2</text>
+<rect x="261.3" y="420.0" width="27.0" height="24.0" rx="3" fill="#fcfcfb" stroke="#52514e" stroke-width="1.3"/>
+<text x="274.8" y="437.0" font-size="11" font-weight="400" fill="#52514e" text-anchor="middle">+3</text>
+<text x="24.0" y="437.0" font-size="11" font-weight="700" fill="#52514e" text-anchor="start">bans you</text>
+<text x="297.3" y="437.0" font-size="11" font-weight="700" fill="#52514e" text-anchor="start">hides you</text>
+<text x="24.0" y="464.0" font-size="12" font-weight="400" fill="#52514e" text-anchor="start">Moves with favors, trouble brought in, and tabs left</text>
+<text x="24.0" y="480.0" font-size="12" font-weight="400" fill="#52514e" text-anchor="start">unpaid.</text>
+<text x="390.0" y="176.0" font-size="11" font-weight="700" fill="#1c5cab" text-anchor="start" letter-spacing="1.2">TRACK</text>
+<line x1="390.0" y1="182.0" x2="736.0" y2="182.0" stroke="#d9d8d3" stroke-width="1" stroke-linecap="butt"/>
+<text x="390.0" y="213.0" font-size="13" font-weight="700" fill="#0b0b0b" text-anchor="start">ATTENTION</text>
+<rect x="390.0" y="222.0" width="21.0" height="21.0" rx="3" fill="#2a78d6" stroke="#52514e" stroke-width="1.3"/>
+<text x="400.5" y="257.0" font-size="10" font-weight="400" fill="#8a8984" text-anchor="middle">1</text>
+<rect x="417.0" y="222.0" width="21.0" height="21.0" rx="3" fill="#2a78d6" stroke="#52514e" stroke-width="1.3"/>
+<text x="427.5" y="257.0" font-size="10" font-weight="400" fill="#8a8984" text-anchor="middle">2</text>
+<rect x="444.0" y="222.0" width="21.0" height="21.0" rx="3" fill="#fcfcfb" stroke="#52514e" stroke-width="1.3"/>
+<text x="454.5" y="257.0" font-size="10" font-weight="400" fill="#8a8984" text-anchor="middle">3</text>
+<rect x="471.0" y="222.0" width="21.0" height="21.0" rx="3" fill="#fcfcfb" stroke="#52514e" stroke-width="1.3"/>
+<text x="481.5" y="257.0" font-size="10" font-weight="400" fill="#8a8984" text-anchor="middle">4</text>
+<rect x="498.0" y="222.0" width="21.0" height="21.0" rx="3" fill="#fcfcfb" stroke="#52514e" stroke-width="1.3"/>
+<text x="508.5" y="257.0" font-size="10" font-weight="400" fill="#8a8984" text-anchor="middle">5</text>
+<rect x="525.0" y="222.0" width="21.0" height="21.0" rx="3" fill="#fcfcfb" stroke="#52514e" stroke-width="1.3"/>
+<text x="535.5" y="257.0" font-size="10" font-weight="400" fill="#8a8984" text-anchor="middle">6</text>
+<text x="390.0" y="276.0" font-size="12" font-weight="400" fill="#52514e" text-anchor="start">+1 for each loud deal here. At 2: a new regular watches</text>
+<text x="390.0" y="292.0" font-size="12" font-weight="400" fill="#52514e" text-anchor="start">you. At 4: a raid or a gang tax. At 6: the place is</text>
+<text x="390.0" y="308.0" font-size="12" font-weight="400" fill="#52514e" text-anchor="start">burned and Mags cuts you off.</text>
+<text x="390.0" y="344.0" font-size="11" font-weight="700" fill="#1c5cab" text-anchor="start" letter-spacing="1.2">FEATURES (THINGS TO DO HERE)</text>
+<line x1="390.0" y1="350.0" x2="736.0" y2="350.0" stroke="#d9d8d3" stroke-width="1" stroke-linecap="butt"/>
+<circle cx="394.0" cy="377.0" r="2.5" fill="#52514e" stroke="none" stroke-width="1"/>
+<text x="402.0" y="381.0" font-size="13" font-weight="400" fill="#0b0b0b" text-anchor="start">Back room: meet a Johnson (roll Cover)</text>
+<circle cx="394.0" cy="400.0" r="2.5" fill="#52514e" stroke="none" stroke-width="1"/>
+<text x="402.0" y="404.0" font-size="13" font-weight="400" fill="#0b0b0b" text-anchor="start">Mags: hear what's moving (roll Talk)</text>
+<circle cx="394.0" cy="423.0" r="2.5" fill="#52514e" stroke="none" stroke-width="1"/>
+<text x="402.0" y="427.0" font-size="13" font-weight="400" fill="#0b0b0b" text-anchor="start">Basement: stash one item, safe from searches</text>
+<circle cx="394.0" cy="446.0" r="2.5" fill="#52514e" stroke="none" stroke-width="1"/>
+<text x="402.0" y="450.0" font-size="13" font-weight="400" fill="#0b0b0b" text-anchor="start">Lie low: Attention –1, owe Mags a favor</text>
+<text x="390.0" y="474.0" font-size="11" font-weight="700" fill="#1c5cab" text-anchor="start" letter-spacing="1.2">EACH VISIT</text>
+<line x1="390.0" y1="480.0" x2="736.0" y2="480.0" stroke="#d9d8d3" stroke-width="1" stroke-linecap="butt"/>
+<circle cx="399.0" cy="507.0" r="9" fill="#cde2fb" stroke="none" stroke-width="1"/>
+<text x="399.0" y="511.0" font-size="11" font-weight="700" fill="#104281" text-anchor="middle">1</text>
+<text x="416.0" y="511.0" font-size="13" font-weight="400" fill="#0b0b0b" text-anchor="start">Roll Attention dice. Each 5–6: roll on the event</text>
+<text x="416.0" y="529.0" font-size="13" font-weight="400" fill="#0b0b0b" text-anchor="start">table.</text>
+<circle cx="399.0" cy="549.0" r="9" fill="#cde2fb" stroke="none" stroke-width="1"/>
+<text x="399.0" y="553.0" font-size="11" font-weight="700" fill="#104281" text-anchor="middle">2</text>
+<text x="416.0" y="553.0" font-size="13" font-weight="400" fill="#0b0b0b" text-anchor="start">Use one feature.</text>
+<circle cx="399.0" cy="573.0" r="9" fill="#cde2fb" stroke="none" stroke-width="1"/>
+<text x="399.0" y="577.0" font-size="11" font-weight="700" fill="#104281" text-anchor="middle">3</text>
+<text x="416.0" y="577.0" font-size="13" font-weight="400" fill="#0b0b0b" text-anchor="start">Loud business? Attention +1.</text>
+<text x="24.0" y="602.0" font-size="11" font-weight="700" fill="#1c5cab" text-anchor="start" letter-spacing="1.2">EVENT TABLE (D6)</text>
+<line x1="24.0" y1="608.0" x2="736.0" y2="608.0" stroke="#d9d8d3" stroke-width="1" stroke-linecap="butt"/>
+<circle cx="28.0" cy="635.0" r="2.5" fill="#52514e" stroke="none" stroke-width="1"/>
+<text x="36.0" y="639.0" font-size="13" font-weight="400" fill="#0b0b0b" text-anchor="start">1 A fixer with a job · 2 An old enemy walks in · 3 Knight Errant asks questions</text>
+<circle cx="28.0" cy="658.0" r="2.5" fill="#52514e" stroke="none" stroke-width="1"/>
+<text x="36.0" y="662.0" font-size="13" font-weight="400" fill="#0b0b0b" text-anchor="start">4 A gang wants its cut · 5 A free rumor · 6 A fight breaks out</text>
+<text x="24.0" y="686.0" font-size="11" font-weight="700" fill="#1c5cab" text-anchor="start" letter-spacing="1.2">NEXT-BEAT MENU</text>
+<line x1="24.0" y1="692.0" x2="736.0" y2="692.0" stroke="#d9d8d3" stroke-width="1" stroke-linecap="butt"/>
+<rect x="24.0" y="713.0" width="12.0" height="12.0" rx="2" fill="#2a78d6" stroke="#52514e" stroke-width="1.2"/>
+<path d="M26.5,719.0 l3,3 l5,-6" fill="none" stroke="#ffffff" stroke-width="1.8"/>
+<text x="44.0" y="723.0" font-size="13" font-weight="400" fill="#0b0b0b" text-anchor="start">A regular turns up dead in the alley</text>
+<rect x="24.0" y="736.0" width="12.0" height="12.0" rx="2" fill="#fcfcfb" stroke="#52514e" stroke-width="1.2"/>
+<text x="44.0" y="746.0" font-size="13" font-weight="400" fill="#0b0b0b" text-anchor="start">Mags is selling information about you too</text>
+<rect x="24.0" y="759.0" width="12.0" height="12.0" rx="2" fill="#fcfcfb" stroke="#52514e" stroke-width="1.2"/>
+<text x="44.0" y="769.0" font-size="13" font-weight="400" fill="#0b0b0b" text-anchor="start">A corp buys the block</text>
+<rect x="24.0" y="782.0" width="12.0" height="12.0" rx="2" fill="#fcfcfb" stroke="#52514e" stroke-width="1.2"/>
+<text x="44.0" y="792.0" font-size="13" font-weight="400" fill="#0b0b0b" text-anchor="start">A rival crew starts drinking here</text>
+<rect x="24.0" y="805.0" width="12.0" height="12.0" rx="2" fill="#fcfcfb" stroke="#52514e" stroke-width="1.2"/>
+<line x1="44.0" y1="817.0" x2="736.0" y2="817.0" stroke="#d9d8d3" stroke-width="1" stroke-linecap="butt" stroke-dasharray="3 3"/>
+<text x="24.0" y="839.0" font-size="11" font-weight="700" fill="#1c5cab" text-anchor="start" letter-spacing="1.2">WHAT WE THINK ABOUT THIS PLACE</text>
+<line x1="24.0" y1="845.0" x2="736.0" y2="845.0" stroke="#d9d8d3" stroke-width="1" stroke-linecap="butt"/>
+<rect x="24.0" y="864.0" width="3.0" height="19.0" rx="1" fill="#eb6834" stroke="none" stroke-width="1"/>
+<text x="36.0" y="876.0" font-size="13" font-weight="400" fill="#52514e" text-anchor="start" font-style="italic">"Mags knows more than she says." (Dee)</text>
+<line x1="24.0" y1="904.0" x2="736.0" y2="904.0" stroke="#d9d8d3" stroke-width="1" stroke-linecap="butt"/>
+</svg>
