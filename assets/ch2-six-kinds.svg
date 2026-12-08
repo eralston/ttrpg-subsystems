@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 520" width="760" height="520" role="img" aria-labelledby="title desc" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title id="title">Six kinds of sub-system</title>
+<desc id="desc">Six cards. Progress (how close are we?): Blades clocks, Apocalypse World countdowns, PF2 Victory Points. Pressure (what does waiting cost?): Tension Pool, Torchbearer's grind, usage die. Threats and plots (what happens if nobody stops it?): Dungeon World fronts, 13th Age icon dice, Vampyramid. Organizations and places (what can it do, and what does it need?): Blades crew sheet, Reign companies, D&amp;D Bastions. Relationships and reputation (who owes whom?): Shadowrun contacts, Urban Shadows Debts, Blades heat. Routines and inner state (what do time and the work cost us?): Blades downtime, The One Ring journeys, Alien stress dice.</desc>
+<rect x="0.0" y="0.0" width="760.0" height="520.0" rx="16" fill="#fcfcfb" stroke="#d9d8d3" stroke-width="1"/>
+<defs><marker id="k" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1c5cab"/></marker></defs>
+<rect x="24.0" y="22.0" width="228.0" height="222.0" rx="12" fill="#ffffff" stroke="#d9d8d3" stroke-width="1"/>
+<path d="M64.0,62.0 L64.0,40.0 A22,22 0 0 1 83.1,51.0 Z" fill="#2a78d6" stroke="#52514e" stroke-width="1.5"/>
+<path d="M64.0,62.0 L83.1,51.0 A22,22 0 0 1 83.1,73.0 Z" fill="#2a78d6" stroke="#52514e" stroke-width="1.5"/>
+<path d="M64.0,62.0 L83.1,73.0 A22,22 0 0 1 64.0,84.0 Z" fill="#2a78d6" stroke="#52514e" stroke-width="1.5"/>
+<path d="M64.0,62.0 L64.0,84.0 A22,22 0 0 1 44.9,73.0 Z" fill="#fcfcfb" stroke="#52514e" stroke-width="1.5"/>
+<path d="M64.0,62.0 L44.9,73.0 A22,22 0 0 1 44.9,51.0 Z" fill="#fcfcfb" stroke="#52514e" stroke-width="1.5"/>
+<path d="M64.0,62.0 L44.9,51.0 A22,22 0 0 1 64.0,40.0 Z" fill="#fcfcfb" stroke="#52514e" stroke-width="1.5"/>
+<text x="42.0" y="112.0" font-size="15" font-weight="700" fill="#0b0b0b" text-anchor="start">Progress</text>
+<text x="42.0" y="134.0" font-size="13" font-weight="400" fill="#52514e" text-anchor="start" font-style="italic">How close are we?</text>
+<circle cx="46.0" cy="158.0" r="3" fill="#2a78d6" stroke="none" stroke-width="1"/>
+<text x="56.0" y="162.0" font-size="12.5" font-weight="400" fill="#0b0b0b" text-anchor="start">Blades progress clocks</text>
+<circle cx="46.0" cy="180.0" r="3" fill="#2a78d6" stroke="none" stroke-width="1"/>
+<text x="56.0" y="184.0" font-size="12.5" font-weight="400" fill="#0b0b0b" text-anchor="start">Apocalypse World countdowns</text>
+<circle cx="46.0" cy="202.0" r="3" fill="#2a78d6" stroke="none" stroke-width="1"/>
+<text x="56.0" y="206.0" font-size="12.5" font-weight="400" fill="#0b0b0b" text-anchor="start">PF2 Victory Points</text>
+<rect x="266.0" y="22.0" width="228.0" height="222.0" rx="12" fill="#ffffff" stroke="#d9d8d3" stroke-width="1"/>
+<rect x="284.0" y="50.0" width="22.0" height="22.0" rx="4" fill="#b7d3f6" stroke="#52514e" stroke-width="1.2"/>
+<rect x="300.0" y="56.0" width="22.0" height="22.0" rx="4" fill="#b7d3f6" stroke="#52514e" stroke-width="1.2"/>
+<rect x="316.0" y="50.0" width="22.0" height="22.0" rx="4" fill="#2a78d6" stroke="#52514e" stroke-width="1.2"/>
+<text x="284.0" y="112.0" font-size="15" font-weight="700" fill="#0b0b0b" text-anchor="start">Pressure</text>
+<text x="284.0" y="134.0" font-size="13" font-weight="400" fill="#52514e" text-anchor="start" font-style="italic">What does waiting cost?</text>
+<circle cx="288.0" cy="158.0" r="3" fill="#2a78d6" stroke="none" stroke-width="1"/>
+<text x="298.0" y="162.0" font-size="12.5" font-weight="400" fill="#0b0b0b" text-anchor="start">The Tension Pool</text>
+<circle cx="288.0" cy="180.0" r="3" fill="#2a78d6" stroke="none" stroke-width="1"/>
+<text x="298.0" y="184.0" font-size="12.5" font-weight="400" fill="#0b0b0b" text-anchor="start">Torchbearer's grind</text>
+<circle cx="288.0" cy="202.0" r="3" fill="#2a78d6" stroke="none" stroke-width="1"/>
+<text x="298.0" y="206.0" font-size="12.5" font-weight="400" fill="#0b0b0b" text-anchor="start">The usage die</text>
+<rect x="508.0" y="22.0" width="228.0" height="222.0" rx="12" fill="#ffffff" stroke="#d9d8d3" stroke-width="1"/>
+<rect x="526.0" y="74.0" width="12.0" height="10.0" rx="1" fill="#b7d3f6" stroke="#52514e" stroke-width="1"/>
+<rect x="538.0" y="64.0" width="12.0" height="20.0" rx="1" fill="#86b6ef" stroke="#52514e" stroke-width="1"/>
+<rect x="550.0" y="54.0" width="12.0" height="30.0" rx="1" fill="#5598e7" stroke="#52514e" stroke-width="1"/>
+<rect x="562.0" y="44.0" width="12.0" height="40.0" rx="1" fill="#2a78d6" stroke="#52514e" stroke-width="1"/>
+<text x="526.0" y="112.0" font-size="15" font-weight="700" fill="#0b0b0b" text-anchor="start">Threats and plots</text>
+<text x="526.0" y="134.0" font-size="13" font-weight="400" fill="#52514e" text-anchor="start" font-style="italic">What happens if nobody stops</text>
+<text x="526.0" y="152.0" font-size="13" font-weight="400" fill="#52514e" text-anchor="start" font-style="italic">it?</text>
+<circle cx="530.0" cy="176.0" r="3" fill="#2a78d6" stroke="none" stroke-width="1"/>
+<text x="540.0" y="180.0" font-size="12.5" font-weight="400" fill="#0b0b0b" text-anchor="start">Dungeon World fronts</text>
+<circle cx="530.0" cy="198.0" r="3" fill="#2a78d6" stroke="none" stroke-width="1"/>
+<text x="540.0" y="202.0" font-size="12.5" font-weight="400" fill="#0b0b0b" text-anchor="start">13th Age icon dice</text>
+<circle cx="530.0" cy="220.0" r="3" fill="#2a78d6" stroke="none" stroke-width="1"/>
+<text x="540.0" y="224.0" font-size="12.5" font-weight="400" fill="#0b0b0b" text-anchor="start">The Vampyramid</text>
+<rect x="24.0" y="260.0" width="228.0" height="222.0" rx="12" fill="#ffffff" stroke="#d9d8d3" stroke-width="1"/>
+<rect x="42.0" y="278.0" width="36.0" height="44.0" rx="3" fill="#ffffff" stroke="#52514e" stroke-width="1.2"/>
+<circle cx="49.0" cy="290.0" r="2.6" fill="#2a78d6" stroke="#52514e" stroke-width="0.8"/>
+<circle cx="56.5" cy="290.0" r="2.6" fill="#2a78d6" stroke="#52514e" stroke-width="0.8"/>
+<circle cx="64.0" cy="290.0" r="2.6" fill="#2a78d6" stroke="#52514e" stroke-width="0.8"/>
+<circle cx="71.5" cy="290.0" r="2.6" fill="#fcfcfb" stroke="#52514e" stroke-width="0.8"/>
+<circle cx="49.0" cy="301.0" r="2.6" fill="#2a78d6" stroke="#52514e" stroke-width="0.8"/>
+<circle cx="56.5" cy="301.0" r="2.6" fill="#2a78d6" stroke="#52514e" stroke-width="0.8"/>
+<circle cx="64.0" cy="301.0" r="2.6" fill="#fcfcfb" stroke="#52514e" stroke-width="0.8"/>
+<circle cx="71.5" cy="301.0" r="2.6" fill="#fcfcfb" stroke="#52514e" stroke-width="0.8"/>
+<circle cx="49.0" cy="312.0" r="2.6" fill="#2a78d6" stroke="#52514e" stroke-width="0.8"/>
+<circle cx="56.5" cy="312.0" r="2.6" fill="#2a78d6" stroke="#52514e" stroke-width="0.8"/>
+<circle cx="64.0" cy="312.0" r="2.6" fill="#2a78d6" stroke="#52514e" stroke-width="0.8"/>
+<circle cx="71.5" cy="312.0" r="2.6" fill="#fcfcfb" stroke="#52514e" stroke-width="0.8"/>
+<text x="42.0" y="350.0" font-size="15" font-weight="700" fill="#0b0b0b" text-anchor="start">Organizations and places</text>
+<text x="42.0" y="372.0" font-size="13" font-weight="400" fill="#52514e" text-anchor="start" font-style="italic">What can it do, and what does</text>
+<text x="42.0" y="390.0" font-size="13" font-weight="400" fill="#52514e" text-anchor="start" font-style="italic">it need?</text>
+<circle cx="46.0" cy="414.0" r="3" fill="#2a78d6" stroke="none" stroke-width="1"/>
+<text x="56.0" y="418.0" font-size="12.5" font-weight="400" fill="#0b0b0b" text-anchor="start">Blades crew sheet</text>
+<circle cx="46.0" cy="436.0" r="3" fill="#2a78d6" stroke="none" stroke-width="1"/>
+<text x="56.0" y="440.0" font-size="12.5" font-weight="400" fill="#0b0b0b" text-anchor="start">Reign companies</text>
+<circle cx="46.0" cy="458.0" r="3" fill="#2a78d6" stroke="none" stroke-width="1"/>
+<text x="56.0" y="462.0" font-size="12.5" font-weight="400" fill="#0b0b0b" text-anchor="start">D&amp;D Bastions</text>
+<rect x="266.0" y="260.0" width="228.0" height="222.0" rx="12" fill="#ffffff" stroke="#d9d8d3" stroke-width="1"/>
+<line x1="294.0" y1="300.0" x2="330.0" y2="300.0" stroke="#52514e" stroke-width="2" stroke-linecap="butt"/>
+<circle cx="294.0" cy="300.0" r="10" fill="#86b6ef" stroke="#52514e" stroke-width="1.2"/>
+<circle cx="330.0" cy="300.0" r="10" fill="#2a78d6" stroke="#52514e" stroke-width="1.2"/>
+<text x="284.0" y="350.0" font-size="15" font-weight="700" fill="#0b0b0b" text-anchor="start">Relationships and reputation</text>
+<text x="284.0" y="372.0" font-size="13" font-weight="400" fill="#52514e" text-anchor="start" font-style="italic">Who owes whom, and who</text>
+<text x="284.0" y="390.0" font-size="13" font-weight="400" fill="#52514e" text-anchor="start" font-style="italic">remembers?</text>
+<circle cx="288.0" cy="414.0" r="3" fill="#2a78d6" stroke="none" stroke-width="1"/>
+<text x="298.0" y="418.0" font-size="12.5" font-weight="400" fill="#0b0b0b" text-anchor="start">Shadowrun contacts</text>
+<circle cx="288.0" cy="436.0" r="3" fill="#2a78d6" stroke="none" stroke-width="1"/>
+<text x="298.0" y="440.0" font-size="12.5" font-weight="400" fill="#0b0b0b" text-anchor="start">Urban Shadows Debts</text>
+<circle cx="288.0" cy="458.0" r="3" fill="#2a78d6" stroke="none" stroke-width="1"/>
+<text x="298.0" y="462.0" font-size="12.5" font-weight="400" fill="#0b0b0b" text-anchor="start">Blades heat</text>
+<rect x="508.0" y="260.0" width="228.0" height="222.0" rx="12" fill="#ffffff" stroke="#d9d8d3" stroke-width="1"/>
+<path d="M532.0,300 a16,16 0 0 1 32,0" fill="none" stroke="#1c5cab" stroke-width="2.5" marker-end="url(#k)"/>
+<path d="M564.0,304 a16,16 0 0 1 -32,0" fill="none" stroke="#5598e7" stroke-width="2.5" marker-end="url(#k)"/>
+<text x="526.0" y="350.0" font-size="15" font-weight="700" fill="#0b0b0b" text-anchor="start">Routines and inner state</text>
+<text x="526.0" y="372.0" font-size="13" font-weight="400" fill="#52514e" text-anchor="start" font-style="italic">What do time and the work</text>
+<text x="526.0" y="390.0" font-size="13" font-weight="400" fill="#52514e" text-anchor="start" font-style="italic">cost us?</text>
+<circle cx="530.0" cy="414.0" r="3" fill="#2a78d6" stroke="none" stroke-width="1"/>
+<text x="540.0" y="418.0" font-size="12.5" font-weight="400" fill="#0b0b0b" text-anchor="start">Blades downtime</text>
+<circle cx="530.0" cy="436.0" r="3" fill="#2a78d6" stroke="none" stroke-width="1"/>
+<text x="540.0" y="440.0" font-size="12.5" font-weight="400" fill="#0b0b0b" text-anchor="start">The One Ring journeys</text>
+<circle cx="530.0" cy="458.0" r="3" fill="#2a78d6" stroke="none" stroke-width="1"/>
+<text x="540.0" y="462.0" font-size="12.5" font-weight="400" fill="#0b0b0b" text-anchor="start">Alien stress dice</text>
+</svg>

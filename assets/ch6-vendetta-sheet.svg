@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 703" width="760" height="703" role="img" aria-labelledby="title desc" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title id="title">Relationship sheet: Vendetta, Ash versus Rook</title>
+<desc id="desc">Shared vendetta sheet. Heat is 3 of 6. The Upper Hand ladder sits at -1, toward Ash. Rungs reached: slights and sabotage. Rook's four-segment scheme clock has one segment filled. Leverage, a next-beat menu and a ledger of grievances follow.</desc>
+<rect x="0.0" y="0.0" width="760.0" height="703.0" rx="16" fill="#fcfcfb" stroke="#d9d8d3" stroke-width="1"/>
+<rect x="0.0" y="0.0" width="760.0" height="76.0" rx="16" fill="#104281" stroke="none" stroke-width="1"/>
+<rect x="0.0" y="40.0" width="760.0" height="36.0" rx="0" fill="#104281" stroke="none" stroke-width="1"/>
+<text x="24.0" y="28.0" font-size="11" font-weight="700" fill="#cde2fb" text-anchor="start" letter-spacing="1.5">RELATIONSHIP · ONE SHARED SHEET PER FEUD</text>
+<text x="24.0" y="60.0" font-size="24" font-weight="700" fill="#ffffff" text-anchor="start">VENDETTA: ASH vs. ROOK</text>
+<text x="24.0" y="104.0" font-size="15" font-weight="400" fill="#52514e" text-anchor="start" font-style="italic">Two people bound by grievance. The feud has momentum of its own and remembers everything.</text>
+<text x="24.0" y="126.0" font-size="12" font-weight="400" fill="#8a8984" text-anchor="start">Turn: each downtime, plus triggers in play · Origin: Rook sold out Ash's last crew</text>
+<text x="24.0" y="156.0" font-size="11" font-weight="700" fill="#1c5cab" text-anchor="start" letter-spacing="1.2">TRACKS</text>
+<line x1="24.0" y1="162.0" x2="370.0" y2="162.0" stroke="#d9d8d3" stroke-width="1" stroke-linecap="butt"/>
+<text x="24.0" y="193.0" font-size="13" font-weight="700" fill="#0b0b0b" text-anchor="start">HEAT</text>
+<rect x="24.0" y="202.0" width="21.0" height="21.0" rx="3" fill="#2a78d6" stroke="#52514e" stroke-width="1.3"/>
+<text x="34.5" y="237.0" font-size="10" font-weight="400" fill="#8a8984" text-anchor="middle">1</text>
+<rect x="51.0" y="202.0" width="21.0" height="21.0" rx="3" fill="#2a78d6" stroke="#52514e" stroke-width="1.3"/>
+<text x="61.5" y="237.0" font-size="10" font-weight="400" fill="#8a8984" text-anchor="middle">2</text>
+<rect x="78.0" y="202.0" width="21.0" height="21.0" rx="3" fill="#2a78d6" stroke="#52514e" stroke-width="1.3"/>
+<text x="88.5" y="237.0" font-size="10" font-weight="400" fill="#8a8984" text-anchor="middle">3</text>
+<rect x="105.0" y="202.0" width="21.0" height="21.0" rx="3" fill="#fcfcfb" stroke="#52514e" stroke-width="1.3"/>
+<text x="115.5" y="237.0" font-size="10" font-weight="400" fill="#8a8984" text-anchor="middle">4</text>
+<rect x="132.0" y="202.0" width="21.0" height="21.0" rx="3" fill="#fcfcfb" stroke="#52514e" stroke-width="1.3"/>
+<text x="142.5" y="237.0" font-size="10" font-weight="400" fill="#8a8984" text-anchor="middle">5</text>
+<rect x="159.0" y="202.0" width="21.0" height="21.0" rx="3" fill="#fcfcfb" stroke="#52514e" stroke-width="1.3"/>
+<text x="169.5" y="237.0" font-size="10" font-weight="400" fill="#8a8984" text-anchor="middle">6</text>
+<text x="24.0" y="256.0" font-size="12" font-weight="400" fill="#52514e" text-anchor="start">How hot it burns. No act may go above the current Heat.</text>
+<text x="24.0" y="291.0" font-size="13" font-weight="700" fill="#0b0b0b" text-anchor="start">UPPER HAND</text>
+<rect x="50.5" y="300.0" width="27.0" height="24.0" rx="3" fill="#fcfcfb" stroke="#52514e" stroke-width="1.3"/>
+<text x="64.0" y="317.0" font-size="11" font-weight="400" fill="#52514e" text-anchor="middle">-3</text>
+<rect x="80.5" y="300.0" width="27.0" height="24.0" rx="3" fill="#fcfcfb" stroke="#52514e" stroke-width="1.3"/>
+<text x="94.0" y="317.0" font-size="11" font-weight="400" fill="#52514e" text-anchor="middle">-2</text>
+<rect x="110.5" y="300.0" width="27.0" height="24.0" rx="3" fill="#2a78d6" stroke="#52514e" stroke-width="1.3"/>
+<text x="124.0" y="317.0" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">-1</text>
+<rect x="140.5" y="300.0" width="27.0" height="24.0" rx="3" fill="#fcfcfb" stroke="#52514e" stroke-width="1.3"/>
+<text x="154.0" y="317.0" font-size="11" font-weight="400" fill="#52514e" text-anchor="middle">0</text>
+<rect x="170.5" y="300.0" width="27.0" height="24.0" rx="3" fill="#fcfcfb" stroke="#52514e" stroke-width="1.3"/>
+<text x="184.0" y="317.0" font-size="11" font-weight="400" fill="#52514e" text-anchor="middle">+1</text>
+<rect x="200.5" y="300.0" width="27.0" height="24.0" rx="3" fill="#fcfcfb" stroke="#52514e" stroke-width="1.3"/>
+<text x="214.0" y="317.0" font-size="11" font-weight="400" fill="#52514e" text-anchor="middle">+2</text>
+<rect x="230.5" y="300.0" width="27.0" height="24.0" rx="3" fill="#fcfcfb" stroke="#52514e" stroke-width="1.3"/>
+<text x="244.0" y="317.0" font-size="11" font-weight="400" fill="#52514e" text-anchor="middle">+3</text>
+<text x="24.0" y="317.0" font-size="11" font-weight="700" fill="#52514e" text-anchor="start">ASH</text>
+<text x="266.5" y="317.0" font-size="11" font-weight="700" fill="#52514e" text-anchor="start">ROOK</text>
+<text x="24.0" y="344.0" font-size="12" font-weight="400" fill="#52514e" text-anchor="start">Moves one step toward whoever struck last.</text>
+<text x="24.0" y="380.0" font-size="11" font-weight="700" fill="#1c5cab" text-anchor="start" letter-spacing="1.2">RUNGS REACHED</text>
+<line x1="24.0" y1="386.0" x2="370.0" y2="386.0" stroke="#d9d8d3" stroke-width="1" stroke-linecap="butt"/>
+<rect x="24.0" y="407.0" width="12.0" height="12.0" rx="2" fill="#2a78d6" stroke="#52514e" stroke-width="1.2"/>
+<path d="M26.5,413.0 l3,3 l5,-6" fill="none" stroke="#ffffff" stroke-width="1.8"/>
+<text x="44.0" y="417.0" font-size="13" font-weight="400" fill="#0b0b0b" text-anchor="start">1 Slights</text>
+<rect x="24.0" y="430.0" width="12.0" height="12.0" rx="2" fill="#2a78d6" stroke="#52514e" stroke-width="1.2"/>
+<path d="M26.5,436.0 l3,3 l5,-6" fill="none" stroke="#ffffff" stroke-width="1.8"/>
+<text x="44.0" y="440.0" font-size="13" font-weight="400" fill="#0b0b0b" text-anchor="start">2 Sabotage</text>
+<rect x="24.0" y="453.0" width="12.0" height="12.0" rx="2" fill="#fcfcfb" stroke="#52514e" stroke-width="1.2"/>
+<text x="44.0" y="463.0" font-size="13" font-weight="400" fill="#0b0b0b" text-anchor="start">3 Threats</text>
+<rect x="24.0" y="476.0" width="12.0" height="12.0" rx="2" fill="#fcfcfb" stroke="#52514e" stroke-width="1.2"/>
+<text x="44.0" y="486.0" font-size="13" font-weight="400" fill="#0b0b0b" text-anchor="start">4 Violence</text>
+<rect x="24.0" y="499.0" width="12.0" height="12.0" rx="2" fill="#fcfcfb" stroke="#52514e" stroke-width="1.2"/>
+<text x="44.0" y="509.0" font-size="13" font-weight="400" fill="#0b0b0b" text-anchor="start">5 Blood</text>
+<rect x="24.0" y="522.0" width="12.0" height="12.0" rx="2" fill="#fcfcfb" stroke="#52514e" stroke-width="1.2"/>
+<text x="44.0" y="532.0" font-size="13" font-weight="400" fill="#0b0b0b" text-anchor="start">6 To the end</text>
+<text x="390.0" y="156.0" font-size="11" font-weight="700" fill="#1c5cab" text-anchor="start" letter-spacing="1.2">CLOCK</text>
+<line x1="390.0" y1="162.0" x2="736.0" y2="162.0" stroke="#d9d8d3" stroke-width="1" stroke-linecap="butt"/>
+<path d="M424.0,216.0 L424.0,184.0 A32,32 0 0 1 456.0,216.0 Z" fill="#2a78d6" stroke="#52514e" stroke-width="1.5"/>
+<path d="M424.0,216.0 L456.0,216.0 A32,32 0 0 1 424.0,248.0 Z" fill="#fcfcfb" stroke="#52514e" stroke-width="1.5"/>
+<path d="M424.0,216.0 L424.0,248.0 A32,32 0 0 1 392.0,216.0 Z" fill="#fcfcfb" stroke="#52514e" stroke-width="1.5"/>
+<path d="M424.0,216.0 L392.0,216.0 A32,32 0 0 1 424.0,184.0 Z" fill="#fcfcfb" stroke="#52514e" stroke-width="1.5"/>
+<text x="472.0" y="194.0" font-size="13" font-weight="700" fill="#0b0b0b" text-anchor="start">ROOK'S SCHEME</text>
+<text x="472.0" y="213.0" font-size="12" font-weight="400" fill="#52514e" text-anchor="start">Each downtime roll Heat dice; each 5–6</text>
+<text x="472.0" y="229.0" font-size="12" font-weight="400" fill="#52514e" text-anchor="start">ticks. Full: Rook acts at any rung up to</text>
+<text x="472.0" y="245.0" font-size="12" font-weight="400" fill="#52514e" text-anchor="start">Heat.</text>
+<text x="390.0" y="280.0" font-size="11" font-weight="700" fill="#1c5cab" text-anchor="start" letter-spacing="1.2">LEVERAGE</text>
+<line x1="390.0" y1="286.0" x2="736.0" y2="286.0" stroke="#d9d8d3" stroke-width="1" stroke-linecap="butt"/>
+<circle cx="394.0" cy="313.0" r="2.5" fill="#52514e" stroke="none" stroke-width="1"/>
+<text x="402.0" y="317.0" font-size="13" font-weight="400" fill="#0b0b0b" text-anchor="start">Ash holds: Rook's real name</text>
+<circle cx="394.0" cy="336.0" r="2.5" fill="#52514e" stroke="none" stroke-width="1"/>
+<text x="402.0" y="340.0" font-size="13" font-weight="400" fill="#0b0b0b" text-anchor="start">Rook holds: where Ash's sister lives</text>
+<text x="390.0" y="364.0" font-size="11" font-weight="700" fill="#1c5cab" text-anchor="start" letter-spacing="1.2">NEXT-BEAT MENU</text>
+<line x1="390.0" y1="370.0" x2="736.0" y2="370.0" stroke="#d9d8d3" stroke-width="1" stroke-linecap="butt"/>
+<rect x="390.0" y="391.0" width="12.0" height="12.0" rx="2" fill="#fcfcfb" stroke="#52514e" stroke-width="1.2"/>
+<text x="410.0" y="401.0" font-size="13" font-weight="400" fill="#0b0b0b" text-anchor="start">Rook hires Ash's favorite fixer away</text>
+<rect x="390.0" y="414.0" width="12.0" height="12.0" rx="2" fill="#fcfcfb" stroke="#52514e" stroke-width="1.2"/>
+<text x="410.0" y="424.0" font-size="13" font-weight="400" fill="#0b0b0b" text-anchor="start">Rook's new crew wears Ash's old colors</text>
+<rect x="390.0" y="437.0" width="12.0" height="12.0" rx="2" fill="#fcfcfb" stroke="#52514e" stroke-width="1.2"/>
+<text x="410.0" y="447.0" font-size="13" font-weight="400" fill="#0b0b0b" text-anchor="start">A Johnson offers a job against Rook</text>
+<rect x="390.0" y="460.0" width="12.0" height="12.0" rx="2" fill="#fcfcfb" stroke="#52514e" stroke-width="1.2"/>
+<line x1="410.0" y1="472.0" x2="736.0" y2="472.0" stroke="#d9d8d3" stroke-width="1" stroke-linecap="butt" stroke-dasharray="3 3"/>
+<text x="24.0" y="556.0" font-size="11" font-weight="700" fill="#1c5cab" text-anchor="start" letter-spacing="1.2">LEDGER (WHO · WHAT · WEIGHT 1–3)</text>
+<line x1="24.0" y1="562.0" x2="736.0" y2="562.0" stroke="#d9d8d3" stroke-width="1" stroke-linecap="butt"/>
+<rect x="24.0" y="581.0" width="3.0" height="19.0" rx="1" fill="#eb6834" stroke="none" stroke-width="1"/>
+<text x="36.0" y="593.0" font-size="13" font-weight="400" fill="#52514e" text-anchor="start" font-style="italic">Rook → Ash: sold out the crew · 3</text>
+<rect x="24.0" y="606.0" width="3.0" height="19.0" rx="1" fill="#eb6834" stroke="none" stroke-width="1"/>
+<text x="36.0" y="618.0" font-size="13" font-weight="400" fill="#52514e" text-anchor="start" font-style="italic">Ash → Rook: burned his safehouse · 2</text>
+<rect x="24.0" y="631.0" width="3.0" height="19.0" rx="1" fill="#eb6834" stroke="none" stroke-width="1"/>
+<text x="36.0" y="643.0" font-size="13" font-weight="400" fill="#52514e" text-anchor="start" font-style="italic">Rook → Ash: badmouthed Ash to every fixer in Tacoma · 1</text>
+<line x1="24.0" y1="671.0" x2="736.0" y2="671.0" stroke="#d9d8d3" stroke-width="1" stroke-linecap="butt"/>
+</svg>
